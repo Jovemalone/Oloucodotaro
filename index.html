@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Denis Santana | Tarô na Prática</title>
+<meta name="description" content="Tiragens de tarô com Denis Santana: 3 cartas, 6 cartas e Quadrado Mágico. Leitura em texto e áudio no Direct.">
+<meta property="og:title" content="Denis Santana | Tarô na Prática">
+<meta property="og:description" content="Escolha sua tiragem: 3 cartas, 6 cartas ou Quadrado Mágico.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🃏</text></svg>">
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body {
+    font-family: Georgia, 'Times New Roman', serif;
+    background: radial-gradient(ellipse at top, #1b2a4a 0%, #0d1526 55%, #070d1a 100%);
+    color:#f2e8d5; min-height:100vh;
+    display:flex; flex-direction:column; align-items:center;
+    padding:48px 20px 40px;
+  }
+  .stars { position:fixed; inset:0; pointer-events:none; opacity:.55;
+    background-image:
+      radial-gradient(1.5px 1.5px at 12% 18%, #ffe9b0 50%, transparent 51%),
+      radial-gradient(1px 1px at 82% 12%, #fff 50%, transparent 51%),
+      radial-gradient(1.5px 1.5px at 68% 30%, #ffe9b0 50%, transparent 51%),
+      radial-gradient(1px 1px at 28% 42%, #fff 50%, transparent 51%),
+      radial-gradient(1.5px 1.5px at 92% 48%, #ffe9b0 50%, transparent 51%),
+      radial-gradient(1px 1px at 6% 62%, #fff 50%, transparent 51%),
+      radial-gradient(1.5px 1.5px at 45% 8%, #ffe9b0 50%, transparent 51%),
+      radial-gradient(1px 1px at 55% 72%, #fff 50%, transparent 51%),
+      radial-gradient(1.5px 1.5px at 18% 85%, #ffe9b0 50%, transparent 51%),
+      radial-gradient(1px 1px at 88% 88%, #fff 50%, transparent 51%);
+  }
+  .moon { font-size:44px; margin-bottom:10px; filter:drop-shadow(0 0 14px rgba(255,217,138,.55)); }
+  h1 { font-size:28px; font-weight:normal; letter-spacing:.5px; text-align:center; color:#ffd98a; }
+  .handle { margin-top:6px; font-size:16px; color:#cbbd97; text-align:center; }
+  .tagline { margin:18px 0 34px; font-size:16px; line-height:1.55; text-align:center; color:#e8dcc0; max-width:400px; }
+  .links { width:100%; max-width:430px; display:flex; flex-direction:column; gap:16px; position:relative; z-index:1; }
+  a.btn {
+    display:block; text-decoration:none; color:#f7efdb;
+    background:linear-gradient(180deg, rgba(38,56,94,.92), rgba(24,38,68,.92));
+    border:1px solid #c9a44c; border-radius:16px;
+    padding:18px 20px; text-align:center;
+    box-shadow:0 6px 22px rgba(0,0,0,.45), inset 0 0 0 3px rgba(201,164,76,.14);
+    transition:transform .15s ease, box-shadow .15s ease, background .15s ease;
+  }
+  a.btn:hover, a.btn:active { transform:translateY(-2px); background:linear-gradient(180deg, rgba(52,74,120,.95), rgba(32,50,88,.95));
+    box-shadow:0 10px 28px rgba(0,0,0,.5), 0 0 18px rgba(255,217,138,.22), inset 0 0 0 3px rgba(201,164,76,.2); }
+  .btn .title { display:block; font-size:19px; color:#ffd98a; letter-spacing:.3px; }
+  .btn .desc { display:block; margin-top:5px; font-size:14.5px; color:#ddd0ae; line-height:1.45; }
+  .btn .price { display:inline-block; margin-top:9px; font-size:15px; color:#0d1526; background:#ffd98a;
+    padding:3px 14px; border-radius:999px; font-weight:bold; }
+  a.btn.whats { background:linear-gradient(180deg, rgba(20,70,48,.92), rgba(13,48,33,.92)); border-color:#4caf7d; }
+  a.btn.whats .title { color:#a9e8c3; }
+  footer { margin-top:38px; font-size:13.5px; color:#9d8f6b; text-align:center; line-height:1.6; position:relative; z-index:1; }
+</style>
+</head>
+<body>
+<div class="stars"></div>
+<div class="moon">🌙</div>
+<h1>Denis Santana</h1>
+<div class="handle">@oloucodotaro · Tarô na Prática</div>
+<p class="tagline">O tarô mostra tendências e o que está por trás da situação. A escolha continua sendo sua. Escolha sua tiragem:</p>
+
+<div class="links">
+  <a class="btn" href="https://pay.kiwify.com.br/LjONCZq">
+    <span class="title">🃏 Tiragem de 3 cartas</span>
+    <span class="desc">Uma pergunta objetiva, resposta em texto e áudio em até 48h</span>
+    <span class="price">R$ 19,90</span>
+  </a>
+  <a class="btn" href="https://pay.kiwify.com.br/EQl3zRZ">
+    <span class="title">🔮 Tiragem de 6 cartas</span>
+    <span class="desc">Um tema ou uma decisão, carta por carta, em até 3 dias</span>
+    <span class="price">R$ 34,90</span>
+  </a>
+  <a class="btn" href="https://pay.kiwify.com.br/84SdrTa">
+    <span class="title">✨ Quadrado Mágico</span>
+    <span class="desc">A tiragem mais completa: a situação olhada por vários ângulos, em até 3 dias</span>
+    <span class="price">R$ 59,90</span>
+  </a>
+  <a class="btn whats" href="https://wa.me/5594991348264?text=Oi%21%20Vim%20pelo%20%40oloucodotaro%20e%20quero%20saber%20sobre%20as%20tiragens">
+    <span class="title">💬 Dúvidas no WhatsApp</span>
+    <span class="desc">Fala comigo antes de escolher sua tiragem</span>
+  </a>
+</div>
+
+<footer>Leitura entregue em texto e áudio no Direct do Instagram.<br>Pagamento seguro pela Kiwify: Pix, cartão ou boleto.</footer>
+</body>
+</html>
