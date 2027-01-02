@@ -4,176 +4,181 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Denis Santana | Tarô na Prática</title>
-<meta name="description" content="Tiragens de tarô com Denis Santana: 3 cartas, 6 cartas, Quadrado Mágico e Mandala Astrológica 2027. Depois da compra, chame no WhatsApp. Resposta em até 24 horas.">
+<meta name="description" content="Tiragens de tarô com Denis Santana: 3 cartas, 6 cartas, Quadrado Mágico e Mandala Astrológica 2027. Entrega em até 24h.">
 <meta property="og:title" content="Denis Santana | Tarô na Prática">
 <meta property="og:description" content="Clareza e direção para as suas escolhas. Escolha sua tiragem.">
 <meta property="og:type" content="website">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><path d='M70 12a40 40 0 1 0 18 58A32 32 0 0 1 70 12z' fill='%23E8C568'/></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-  * { margin:0; padding:0; box-sizing:border-box; }
-  body {
-    font-family:'Inter', system-ui, sans-serif;
-    background:
-      radial-gradient(ellipse 90% 42% at 50% -6%, rgba(232,197,104,.16) 0%, rgba(232,197,104,.05) 42%, transparent 70%),
-      linear-gradient(180deg, #14213D 0%, #0B132B 46%, #070D1E 100%);
-    color:#F2EAD6; min-height:100vh;
-    display:flex; flex-direction:column; align-items:center;
-    padding:52px 20px 44px;
-  }
-  .stars { position:fixed; inset:0; pointer-events:none; opacity:.5;
-    background-image:
-      radial-gradient(1.5px 1.5px at 12% 16%, #FFE9B0 50%, transparent 51%),
-      radial-gradient(1px 1px at 84% 10%, #fff 50%, transparent 51%),
-      radial-gradient(1.5px 1.5px at 70% 28%, #FFE9B0 50%, transparent 51%),
-      radial-gradient(1px 1px at 26% 40%, #fff 50%, transparent 51%),
-      radial-gradient(1.5px 1.5px at 93% 46%, #FFE9B0 50%, transparent 51%),
-      radial-gradient(1px 1px at 6% 60%, #fff 50%, transparent 51%),
-      radial-gradient(1px 1px at 56% 70%, #fff 50%, transparent 51%),
-      radial-gradient(1.5px 1.5px at 18% 84%, #FFE9B0 50%, transparent 51%),
-      radial-gradient(1px 1px at 88% 87%, #fff 50%, transparent 51%);
-  }
-  .moon { margin-bottom:16px; filter:drop-shadow(0 0 16px rgba(232,197,104,.35)); }
-  h1 { font-family:'Cinzel', Georgia, serif; font-size:31px; font-weight:600; letter-spacing:1.5px; text-align:center; color:#E8C568; }
-  .handle { margin-top:8px; font-size:14.5px; letter-spacing:.4px; color:#C9B98F; text-align:center; }
-  .tagline { margin:24px 0 0; font-size:16.5px; line-height:1.65; text-align:center; color:#EDE3C8; max-width:410px; }
-  .choose { margin:30px 0 18px; font-size:12.5px; font-weight:600; letter-spacing:4px; text-transform:uppercase; color:#A98F57; text-align:center; }
-  .links { width:100%; max-width:440px; display:flex; flex-direction:column; gap:16px; position:relative; z-index:1; }
-  a.card {
-    position:relative; display:block; text-decoration:none; color:#F7EFDB; text-align:left;
-    background:rgba(20,33,61,.62); backdrop-filter:blur(6px);
-    border:1px solid rgba(232,197,104,.38); border-radius:18px;
-    padding:22px 22px 20px;
-    box-shadow:0 8px 26px rgba(0,0,0,.42);
-    transition:transform .16s ease, border-color .16s ease, background .16s ease, box-shadow .16s ease;
-  }
-  a.card:hover, a.card:active { transform:translateY(-2px); border-color:rgba(232,197,104,.75);
-    background:rgba(28,44,78,.72); box-shadow:0 12px 32px rgba(0,0,0,.5), 0 0 20px rgba(232,197,104,.14); }
-  a.card.featured { border:1.5px solid #E8C568; box-shadow:0 8px 26px rgba(0,0,0,.45), 0 0 22px rgba(232,197,104,.16); }
-  .tag { position:absolute; top:-11px; right:18px; background:#E8C568; color:#0B132B;
-    font-size:11px; font-weight:700; letter-spacing:1.2px; text-transform:uppercase;
-    padding:4px 12px; border-radius:999px; }
-  .card-head { display:flex; align-items:center; gap:13px; }
-  .icon { flex:0 0 auto; width:34px; height:34px; display:flex; align-items:center; justify-content:center;
-    border:1px solid rgba(232,197,104,.4); border-radius:10px; background:rgba(11,19,43,.45); }
-  .card .title { font-family:'Cinzel', Georgia, serif; font-size:19px; font-weight:600; letter-spacing:.6px; color:#E8C568; }
-  .card .desc { display:block; margin-top:11px; font-size:14.5px; line-height:1.6; color:#DCD0AE; }
-  .card .cta { display:flex; align-items:center; justify-content:center; gap:8px; margin-top:16px;
-    background:linear-gradient(180deg, #F0D488, #E8C568); color:#0B132B;
-    font-size:15.5px; font-weight:700; letter-spacing:.3px;
-    padding:13px 18px; border-radius:12px;
-    transition:filter .16s ease, transform .16s ease; }
-  a.card:hover .cta, a.card:active .cta { filter:brightness(1.07); }
-  a.card.whats { background:rgba(16,52,38,.55); border-color:rgba(92,196,140,.45); }
-  a.card.whats:hover, a.card.whats:active { border-color:rgba(92,196,140,.8); background:rgba(20,64,46,.65); }
-  a.card.whats .icon { border-color:rgba(92,196,140,.45); }
-  a.card.whats .title { color:#A9E8C3; }
-  a.card.whats .cta { background:linear-gradient(180deg, #3ECF8E, #25B573); color:#06281A; }
-  .alert { width:100%; max-width:440px; margin:0 0 18px; padding:16px 18px; border-radius:16px;
-    background:rgba(92,196,140,.16); border:1.5px solid rgba(92,196,140,.65); color:#EAF7EE;
-    font-size:15px; line-height:1.6; text-align:center; position:relative; z-index:1; }
-  .alert strong { color:#A9E8C3; }
-  footer { margin-top:36px; font-size:13px; color:#93855F; text-align:center; line-height:1.7; position:relative; z-index:1; }
+  /* ===== Formatos de entrega: altere o texto em .sub de cada card no HTML abaixo ===== */
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{font-family:'Inter',system-ui,-apple-system,sans-serif;color:#F5EFE0;min-height:100vh;
+    background:radial-gradient(ellipse 90% 38% at 50% -6%,rgba(232,197,104,.16),rgba(232,197,104,.04) 45%,transparent 72%),
+    linear-gradient(180deg,#14213D 0%,#0B132B 46%,#070D1E 100%);
+    display:flex;justify-content:center;padding:36px 18px 40px}
+  .stars{position:fixed;inset:0;pointer-events:none;opacity:.45;background-image:
+    radial-gradient(1.5px 1.5px at 12% 16%,#FFE9B0 50%,transparent 51%),
+    radial-gradient(1px 1px at 84% 10%,#fff 50%,transparent 51%),
+    radial-gradient(1.5px 1.5px at 70% 28%,#FFE9B0 50%,transparent 51%),
+    radial-gradient(1px 1px at 26% 42%,#fff 50%,transparent 51%),
+    radial-gradient(1px 1px at 93% 52%,#fff 50%,transparent 51%),
+    radial-gradient(1px 1px at 6% 66%,#fff 50%,transparent 51%),
+    radial-gradient(1.5px 1.5px at 18% 88%,#FFE9B0 50%,transparent 51%),
+    radial-gradient(1px 1px at 88% 90%,#fff 50%,transparent 51%)}
+  main{width:100%;max-width:480px;position:relative;z-index:1;display:flex;flex-direction:column;gap:18px}
+  .hero{text-align:center;display:flex;flex-direction:column;align-items:center;gap:10px;padding:2px 4px 4px}
+  .moon{filter:drop-shadow(0 0 14px rgba(232,197,104,.35))}
+  h1{font-family:'Cinzel',Georgia,serif;font-size:32px;font-weight:600;letter-spacing:1.5px;color:#E8C568;text-wrap:balance;line-height:1.15}
+  .handle{font-size:14.5px;letter-spacing:.4px;color:#C9B98F}
+  .tagline{font-size:16px;line-height:1.6;color:#EDE3C8;max-width:420px;text-wrap:balance}
+  .steps{width:100%;display:flex;flex-wrap:wrap;justify-content:center;gap:8px 10px;margin-top:6px;list-style:none}
+  .steps li{display:flex;align-items:center;gap:7px;font-size:13px;font-weight:500;color:#E7DCC0;
+    background:rgba(20,33,61,.55);border:1px solid rgba(232,197,104,.28);border-radius:999px;padding:7px 12px;white-space:nowrap}
+  .steps b{display:flex;align-items:center;justify-content:center;width:18px;height:18px;border-radius:50%;
+    background:#E8C568;color:#0B132B;font-size:11px;font-weight:700;flex:0 0 auto}
+  .seal{font-size:13px;line-height:1.55;color:#C9B98F;text-wrap:balance;max-width:430px}
+  .cards{display:flex;flex-direction:column;gap:18px;margin-top:6px}
+  .card{position:relative;text-align:left;background:rgba(20,33,61,.62);border:1px solid rgba(232,197,104,.32);
+    border-radius:18px;padding:22px;box-shadow:0 8px 26px rgba(0,0,0,.42)}
+  .card.featured{border:2px solid #E8C568;box-shadow:0 8px 26px rgba(0,0,0,.45),0 0 24px rgba(232,197,104,.18)}
+  .card.mandala{border-color:rgba(232,197,104,.5)}
+  .tag{position:absolute;top:-11px;right:18px;background:#E8C568;color:#0B132B;font-size:11px;font-weight:700;
+    letter-spacing:1.2px;text-transform:uppercase;padding:4px 12px;border-radius:999px;white-space:nowrap}
+  .tag.discreet{background:rgba(11,19,43,.92);color:#E8C568;border:1px solid rgba(232,197,104,.65)}
+  .head{display:flex;align-items:center;gap:13px}
+  .icon{flex:0 0 auto;width:40px;height:40px;display:flex;align-items:center;justify-content:center;
+    border:1px solid rgba(232,197,104,.4);border-radius:11px;background:rgba(11,19,43,.45)}
+  .title{font-family:'Cinzel',Georgia,serif;font-size:20px;font-weight:600;letter-spacing:.5px;color:#E8C568;
+    line-height:1.25;text-wrap:balance}
+  .title .year{white-space:nowrap}
+  .sub{margin-top:12px;font-size:13.5px;font-weight:600;letter-spacing:.3px;color:#C9B98F}
+  .desc{margin-top:7px;font-size:15px;line-height:1.6;color:#EDE3C8}
+  .btn{display:flex;align-items:center;justify-content:center;gap:8px;min-height:52px;margin-top:17px;
+    background:linear-gradient(180deg,#F0D488,#E8C568);color:#0B132B;text-decoration:none;
+    font-size:16px;font-weight:700;letter-spacing:.2px;padding:13px 18px;border-radius:12px;text-align:center;
+    transition:filter .16s ease,transform .16s ease}
+  .btn:hover,.btn:active{filter:brightness(1.07);transform:translateY(-1px)}
+  .post{background:rgba(13,46,32,.72);border:1px solid rgba(92,196,140,.5);border-radius:18px;
+    padding:24px 22px;box-shadow:0 8px 26px rgba(0,0,0,.4);text-align:left}
+  .post .head{gap:12px}
+  .post .icon{border-color:rgba(92,196,140,.5);background:rgba(6,32,20,.5)}
+  .post .title{color:#A9E8C3}
+  .post .desc{color:#E4F3E9}
+  .btn.whats{background:linear-gradient(180deg,#3ECF8E,#22B573);color:#04240F;white-space:nowrap;font-size:15.5px}
+  @media (max-width:380px){.btn.whats{font-size:14.5px;padding:13px 10px}.title{font-size:18.5px}h1{font-size:29px}}
+  .faq{display:flex;flex-direction:column;gap:10px}
+  details{background:rgba(20,33,61,.5);border:1px solid rgba(232,197,104,.25);border-radius:14px;padding:4px 18px}
+  summary{cursor:pointer;list-style:none;display:flex;align-items:center;justify-content:space-between;gap:12px;
+    min-height:48px;font-size:15px;font-weight:600;color:#F2EAD6;text-wrap:balance}
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"+";color:#E8C568;font-size:20px;font-weight:400;flex:0 0 auto}
+  details[open] summary::after{content:"–"}
+  details p{padding:2px 0 16px;font-size:14.5px;line-height:1.65;color:#DCD0AE;text-align:left}
+  footer{margin-top:10px;text-align:center;display:flex;flex-direction:column;gap:8px;align-items:center}
+  footer a{color:#C9B98F;font-size:14px;text-decoration:none;border-bottom:1px solid rgba(201,185,143,.4);padding-bottom:1px}
+  footer a:hover{color:#E8C568}
+  footer small{font-size:12.5px;color:#93855F}
 </style>
 </head>
 <body>
-<div class="stars"></div>
+<div class="stars" aria-hidden="true"></div>
+<main>
+  <header class="hero">
+    <svg class="moon" width="52" height="52" viewBox="0 0 64 64" fill="none" stroke="#E8C568" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M44 8a24 24 0 1 0 12 34A19 19 0 0 1 44 8z"/>
+      <path d="M48 10l1.2 3.2L52.4 14.4l-3.2 1.2L48 18.8l-1.2-3.2-3.2-1.2 3.2-1.2z" fill="#E8C568" stroke="none"/>
+    </svg>
+    <h1>Denis Santana</h1>
+    <p class="handle">@oloucodotaro • Tarô na Prática</p>
+    <p class="tagline">Clareza e direção para as suas escolhas. Uma leitura prática e direta para ajudar você a enxergar o cenário com mais segurança.</p>
+    <ol class="steps">
+      <li><b>1</b> Escolha sua tiragem</li>
+      <li><b>2</b> Faça o pagamento</li>
+      <li><b>3</b> Chame no WhatsApp com sua pergunta</li>
+    </ol>
+    <p class="seal">Entrega em até 24h • Foto, texto ou áudio no WhatsApp (não precisa estar online na hora)</p>
+  </header>
 
-<svg class="moon" width="58" height="58" viewBox="0 0 64 64" fill="none" stroke="#E8C568" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-  <path d="M44 8a24 24 0 1 0 12 34A19 19 0 0 1 44 8z"/>
-  <path d="M48 10l1.2 3.2L52.4 14.4l-3.2 1.2L48 18.8l-1.2-3.2-3.2-1.2 3.2-1.2z" fill="#E8C568" stroke="none"/>
-  <circle cx="56" cy="26" r="1.3" fill="#E8C568" stroke="none"/>
-  <circle cx="41" cy="5" r="1.1" fill="#E8C568" stroke="none"/>
-</svg>
+  <section class="cards" aria-label="Tiragens">
+    <!-- Card 1 · formato de entrega: altere o texto em .sub abaixo -->
+    <article class="card">
+      <div class="head">
+        <span class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#E8C568" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="6" width="6" height="13" rx="1.2" transform="rotate(-8 5.5 12.5)"/><rect x="9" y="4.5" width="6" height="13" rx="1.2"/><rect x="15.5" y="6" width="6" height="13" rx="1.2" transform="rotate(8 18.5 12.5)"/></svg></span>
+        <h2 class="title">Tiragem de 3 Cartas</h2>
+      </div>
+      <p class="sub">3 cartas • Texto e áudio</p>
+      <p class="desc">Ideal para uma pergunta objetiva e resposta direta sobre um ponto específico.</p>
+      <a class="btn" href="https://pay.kiwify.com.br/LjONCZq">Escolher • R$ 19,90</a>
+    </article>
 
-<h1>Denis Santana</h1>
-<div class="handle">@oloucodotaro • Tarô na Prática</div>
-<p class="tagline">Clareza e direção para as suas escolhas. O tarô revela o que está oculto na situação para você decidir com segurança.</p>
-<div class="choose">1. Escolha sua tiragem abaixo &nbsp;•&nbsp; 2. Fale comigo no WhatsApp</div>
+    <!-- Card 2 · formato de entrega: altere o texto em .sub abaixo -->
+    <article class="card">
+      <div class="head">
+        <span class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#E8C568" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12z"/><circle cx="12" cy="12" r="3.2"/></svg></span>
+        <h2 class="title">Tiragem de 6 Cartas</h2>
+      </div>
+      <p class="sub">6 cartas • Foto + áudio</p>
+      <p class="desc">Para explorar um tema ou uma decisão com mais calma, analisando carta por carta.</p>
+      <a class="btn" href="https://pay.kiwify.com.br/EQl3zRZ">Escolher • R$ 29,90</a>
+    </article>
 
-<div class="alert"><strong>Comprou? Não esqueça de me chamar no WhatsApp.</strong><br>É por lá que você manda sua pergunta e a gente dá andamento. Respondo em até 24 horas.</div>
+    <!-- Card 3 (destaque) · formato de entrega: altere o texto em .sub abaixo -->
+    <article class="card featured">
+      <span class="tag">Mais escolhida</span>
+      <div class="head">
+        <span class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#E8C568" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M4 9.3h16M4 14.7h16M9.3 4v16M14.7 4v16"/></svg></span>
+        <h2 class="title">Quadrado Mágico</h2>
+      </div>
+      <p class="sub">9 cartas • Foto + áudio</p>
+      <p class="desc">Visão ampla de uma situação por vários ângulos: cenário atual, desafios, forças e caminhos.</p>
+      <a class="btn" href="https://pay.kiwify.com.br/84SdrTa">Escolher • R$ 39,90</a>
+    </article>
 
-<div class="links">
-<a class="card whats" href="https://wa.me/5594991348264?text=Oi%21%20Acabei%20de%20comprar%20uma%20tiragem%20pelo%20site%20do%20%40oloucodotaro%20e%20vim%20mandar%20minha%20pergunta">
-    <span class="card-head">
-      <span class="icon">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#A9E8C3" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <path d="M21 11.5a8.5 8.5 0 0 1-12.4 7.5L3 21l2-5.4A8.5 8.5 0 1 1 21 11.5z"/>
-          <path d="M8.8 8.6c.3-.7 1.3-.7 1.7 0l.5 1c.2.4.1.9-.2 1.2.7 1.2 1.7 2.2 2.9 2.9.3-.3.8-.4 1.2-.2l1 .5c.7.4.7 1.4 0 1.7-2.9 1.4-8.5-4.2-7.1-7.1z"/>
-        </svg>
-      </span>
-      <span class="title">Depois de escolher, fale comigo no WhatsApp</span>
-    </span>
-    <span class="desc">Escolha sua tiragem logo abaixo e faça a compra. Depois volte aqui e me chame no WhatsApp para a gente dar andamento: a mensagem já vai pronta dizendo que você comprou. Sem essa mensagem, eu não sei quem fez a compra.</span>
-    <span class="cta">Comprei minha tiragem, chamar no WhatsApp</span>
-  </a>
-  <a class="card" href="https://pay.kiwify.com.br/LjONCZq">
-    <span class="card-head">
-      <span class="icon">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#E8C568" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <rect x="3" y="5" width="12" height="16" rx="2"/>
-          <path d="M9 3h9a2 2 0 0 1 2 2v13"/>
-          <path d="M9 9.5l.9 1.9 2 .3-1.5 1.4.4 2-1.8-1-1.8 1 .4-2L6.1 11.7l2-.3z"/>
-        </svg>
-      </span>
-      <span class="title">Tiragem de 3 cartas</span>
-    </span>
-    <span class="desc">Uma pergunta objetiva, resposta em texto e áudio em até 24 horas.</span>
-    <span class="cta">Agendar • R$ 19,90</span>
-  </a>
+    <!-- Card 4 · formato de entrega: altere o texto em .sub abaixo -->
+    <article class="card mandala">
+      <span class="tag discreet">Especial 2027</span>
+      <div class="head">
+        <span class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#E8C568" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/><path d="M12 3v6M12 15v6M3 12h6M15 12h6M5.6 5.6l4.2 4.2M14.2 14.2l4.2 4.2M18.4 5.6l-4.2 4.2M9.8 14.2l-4.2 4.2"/></svg></span>
+        <h2 class="title">Mandala Astrológica <span class="year">2027</span></h2>
+      </div>
+      <p class="sub">13 cartas • Foto + áudio carta por carta</p>
+      <p class="desc">Um mapa completo do seu ano: todas as áreas da vida analisadas uma a uma com orientação prática.</p>
+      <a class="btn" href="https://pay.kiwify.com.br/mgsN3Vx">Escolher • R$ 79,90</a>
+    </article>
+  </section>
 
-  <a class="card" href="https://pay.kiwify.com.br/EQl3zRZ">
-    <span class="card-head">
-      <span class="icon">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#E8C568" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12z"/>
-          <circle cx="12" cy="12" r="3.2"/>
-          <circle cx="12" cy="12" r=".6" fill="#E8C568"/>
-        </svg>
-      </span>
-      <span class="title">Tiragem de 6 cartas</span>
-    </span>
-    <span class="desc">Um tema ou uma decisão, carta por carta, com resposta em até 24 horas.</span>
-    <span class="cta">Agendar • R$ 29,90</span>
-  </a>
+  <section class="post" aria-label="Depois da compra">
+    <div class="head">
+      <span class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#A9E8C3" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 0 1-12.4 7.5L3 21l2-5.4A8.5 8.5 0 1 1 21 11.5z"/><path d="M8.8 8.6c.3-.7 1.3-.7 1.7 0l.5 1c.2.4.1.9-.2 1.2.7 1.2 1.7 2.2 2.9 2.9.3-.3.8-.4 1.2-.2l1 .5c.7.4.7 1.4 0 1.7-2.9 1.4-8.5-4.2-7.1-7.1z"/></svg></span>
+      <h2 class="title">Já fez sua compra?</h2>
+    </div>
+    <p class="desc">Toque no botão abaixo para abrir o WhatsApp com a mensagem já pronta. É por lá que você confirma seu pedido e envia sua pergunta.</p>
+    <a class="btn whats" href="https://wa.me/5594991348264?text=Oi%21%20Acabei%20de%20comprar%20uma%20tiragem%20pelo%20site%20do%20%40oloucodotaro%20e%20vim%20mandar%20minha%20pergunta">Já comprei → Chamar no WhatsApp</a>
+  </section>
 
-  <a class="card featured" href="https://pay.kiwify.com.br/84SdrTa">
-    <span class="tag">Mais completa</span>
-    <span class="card-head">
-      <span class="icon">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#E8C568" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <rect x="4" y="4" width="16" height="16" rx="2"/>
-          <path d="M4 9.3h16M4 14.7h16M9.3 4v16M14.7 4v16"/>
-          <path d="M12 2.2l.7 1.8 1.8.7-1.8.7L12 7.2l-.7-1.8-1.8-.7 1.8-.7z" fill="#E8C568" stroke="none"/>
-        </svg>
-      </span>
-      <span class="title">Quadrado Mágico</span>
-    </span>
-    <span class="desc">A tiragem mais completa: a situação olhada por vários ângulos, com resposta em até 24 horas.</span>
-    <span class="cta">Agendar • R$ 39,90</span>
-  </a>
+  <section class="faq" aria-label="Perguntas frequentes">
+    <details>
+      <summary>Preciso estar online na hora da tiragem?</summary>
+      <p>Não. A leitura é feita com calma e enviada no seu WhatsApp em até 24 horas após a confirmação.</p>
+    </details>
+    <details>
+      <summary>O que preciso enviar depois de pagar?</summary>
+      <p>Seu nome completo, a data de nascimento (se preferir), o comprovante ou nome da compra e a pergunta ou tema.</p>
+    </details>
+    <details>
+      <summary>Posso perguntar sobre saúde ou processos judiciais?</summary>
+      <p>O tarô atua como ferramenta de reflexão e organização. Ele não substitui orientação médica, psicológica ou jurídica.</p>
+    </details>
+  </section>
 
-  <a class="card featured" href="https://pay.kiwify.com.br/mgsN3Vx">
-    <span class="tag">Virada 2027</span>
-    <span class="card-head">
-      <span class="icon">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#E8C568" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/>
-          <path d="M12 3v6M12 15v6M3 12h6M15 12h6M5.6 5.6l4.2 4.2M14.2 14.2l4.2 4.2M18.4 5.6l-4.2 4.2M9.8 14.2l-4.2 4.2"/>
-        </svg>
-      </span>
-      <span class="title">Mandala Astrológica 2027</span>
-    </span>
-    <span class="desc">Seu ano em 13 cartas: as áreas da sua vida uma a uma, com foto da tiragem e áudio carta por carta, com resposta em até 24 horas.</span>
-    <span class="cta">Agendar • R$ 79,90</span>
-  </a>
-
-</div>
-
-<div class="alert" style="margin-top:22px;padding:26px 22px;font-size:18px;border-width:2px"><strong style="font-size:21px">Comprou alguma tiragem?</strong><br>Me chama no PV do WhatsApp para a gente dar andamento.<br><span style="font-size:15px">Sem a sua mensagem, eu não sei quem comprou.</span></div>
-
-<footer>Escolheu sua tiragem? Me chame no WhatsApp para a gente dar andamento. Resposta em até 24 horas.<br>Pagamento seguro pela Kiwify: Pix, cartão ou boleto.</footer>
+  <footer>
+    <a href="https://www.instagram.com/oloucodotaro/">Instagram @oloucodotaro</a>
+    <small>© Denis Santana — Tarô na Prática</small>
+  </footer>
+</main>
 </body>
 </html>
